@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "nombre": "Ana García Actualizada",
+    "email": "ana@empresa.com",
+    "rol": "admin",
+    "activo": true
+  },
+  {
+    "id": 2,
+    "nombre": "Luis Martínez",
+    "email": "luis@empresa.com",
+    "rol": "editor",
+    "activo": true
+  },
+  {
+    "id": 3,
+    "nombre": "María López",
+    "email": "maria@empresa.com",
+    "rol": "viewer",
+    "activo": false
+  },
+  {
+    "id": 4,
+    "nombre": "José Orlando Arcila",
+    "email": "jose@empresa.com",
+    "rol": "admin",
+    "activo": true
+  },
+  {
+    "id": 5,
+    "nombre": "Carlos Ramírez",
+    "email": "carlos@empresa.com",
+    "rol": "editor",
+    "activo": true
+  },
+  {
+    "id": 6,
+    "nombre": "Sofía Herrera",
+    "email": "sofia@empresa.com",
+    "rol": "viewer",
+    "activo": false
+  },
+  {
+    "id": 7,
+    "nombre": "Andrés Torres",
+    "email": "andres@empresa.com",
+    "rol": "editor",
+    "activo": true
+  },
+  {
+    "id": 8,
+    "nombre": "Pedro Pérez",
+    "email": "pedro@empresa.com",
+    "rol": "editor",
+    "activo": true
+  },
+  {
+    "id": 9,
+    "nombre": "Pedro Pérez",
+    "email": "pedro@empresa.com",
+    "rol": "editor",
+    "activo": true
+  },
+  {
+    "id": 10,
+    "nombre": "Pedro Pérez",
+    "email": "pedro@empresa.com",
+    "rol": "editor",
+    "activo": true
+  }
+]
